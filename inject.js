@@ -9,7 +9,7 @@ function applyEmojiFont() {
     @font-face {
       font-family: 'GoogleEmoji18';
       src: url('${fontUrl}') format('truetype');
-      unicode-range: U+1F000-1FAFF, U+2600-27BF, U+2300-23FF, U+2B50, U+200D, U+FE0F, U+1F3FB-1F3FF;
+      unicode-range: U+1F000-1FAFF, U+2600-27BF, U+2300-23FF, U+2190-21FF, U+2B50, U+200D, U+FE0F, U+1F3FB-1F3FF;
     }
 
     @font-face {
